@@ -62,7 +62,7 @@ export default function About() {
               (Next.js, React, Node.js, Python) lets me ship the API and interface around the agent too.
             </p>
             <p className={BODY}>
-              At <strong className={STRONG}>Zinnov (Draup)</strong> I build AI automation for workforce intelligence: a
+              Now I&apos;m an AI Engineer at <strong className={STRONG}>PlantNxt Technologies</strong>. Before that, at Zinnov (Draup), I built AI automation for workforce intelligence: a
               LangGraph multi&#8209;agent system that turns plain&#8209;English requests into validated SQL reports, hybrid
               FAISS&nbsp;+&nbsp;BM25 search over 2.6M company records, and LLM&#8209;driven role&#8209;mapping pipelines.
               Outside work I ship open&#8209;source MCP servers, CLI agents and full&#8209;stack apps.
