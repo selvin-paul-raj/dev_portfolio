@@ -50,7 +50,7 @@ export function GET() {
     "",
     `  ${bold(PROFILE.name)}  ${dim("·")}  ${gold("AI Engineer")}  ${dim("·")}  ${PROFILE.location}`,
     `  ${dim(`${PROFILE.currentRole}, ${PROFILE.currentCompany}`)}`,
-    `  ${gold("●")} Open to: ${PROFILE.openTo.join(", ")}`,
+          `${gold("●")} ${PROFILE.status}`,
     "",
     rule,
     `  ${bold("Now")}`,
