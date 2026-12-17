@@ -58,6 +58,7 @@ const PERSON = {
     "https://linkedin.com/in/selvinpaulraj",
     "https://www.hackerrank.com/profile/selvinpaulraj",
     "https://leetcode.com/u/selvinpaulraj/",
+    ],
       jobTitle: "AI Engineer",
     hasOccupation: {
     "@type": "Occupation",
