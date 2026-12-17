@@ -1,7 +1,7 @@
 /* TEAM */
 
 Developer & Designer: Selvin PaulRaj K
-Role: Full-Stack Developer & Associate Data Analyst
+Role: AI Engineer at PlantNxt Technologies
 Site: https://selvinpaulraj.vercel.app
 Location: Chennai, Tamil Nadu, India
 GitHub: https://github.com/selvinpaulrajK
