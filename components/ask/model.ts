@@ -79,7 +79,7 @@ function candidatesFor(c: Citation): string[] {
     case "skills":
       return [`Which projects use ${c.title.replace(/^Skills — /, "")}?`];
     case "profile":
-      return ["What roles is Selvin open to?"];
+              return ["Where does Selvin work now?"];
   }
 }
 
