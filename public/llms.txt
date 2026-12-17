@@ -5,9 +5,9 @@
 ## About
 
 - **Name**: Selvin PaulRaj K
-- **Role**: AI Engineer | Associate Data Analyst (AI Automation)
+- **Role**: AI Engineer
+- **Company**: PlantNxt Technologies
 - **Location**: Chennai, Tamil Nadu, India
-- **Company**: Zinnov / Draup
 - **Award**: SPOT Recognition — Automation CoE, Zinnov/Draup (June 2026)
 - **Education**: M.E Computer Science (AI), Kings Engineering College | B.Tech IT, DMI College of Engineering (CGPA 8.4)
 - **Portfolio**: https://selvinpaulraj.vercel.app
@@ -54,7 +54,7 @@
 - **Evals**: https://selvinpaulraj.vercel.app/evals: published results for the features above: retrieval hit@k and MRR, off-topic refusal, safety gate, free-chat block, fit-check accuracy, and live LLM grounding, with run history and failures included.
 - **Prompt-injection challenge**: https://selvinpaulraj.vercel.app/challenge: five levels, each adding one defense layer: scope filter, system prompt, input filter, output filter, guard model.
 - **Machine-readable resume**: https://selvinpaulraj.vercel.app/resume.json (JSON Resume schema).
-- **Open to**: AI Engineer, GenAI / LLM Engineer, Agentic AI Engineer, Applied AI Engineer roles. Official title is Associate Data Analyst; the work is AI engineering.
+- **Status**: AI Engineer at PlantNxt Technologies, Chennai (since Dec 2026). Previously Associate Data Analyst (AI Automation) at Zinnov / Draup, Sep 2025 - Nov 2026.
 
 ## This Site Is MCP-Enabled
 
