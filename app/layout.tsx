@@ -63,7 +63,7 @@ const PERSON = {
     "@type": "Occupation",
     name: "AI Engineer",
     description:
-      "Builds LangGraph multi-agent systems, hybrid retrieval (FAISS + BM25), MCP servers, and LLM evaluation pipelines. Open to AI Engineer roles.",
+    
     "Builds LangGraph multi-agent systems, hybrid retrieval (FAISS + BM25), MCP servers, and LLM evaluation pipelines. AI Engineer at PlantNxt Technologies, Chennai.",
   },
   description:
