@@ -9,7 +9,7 @@
 [![MCP Enabled](https://img.shields.io/badge/MCP-2024--11--05-7c3aed?style=flat-square)](https://selvinpaulraj.vercel.app/api/mcp)
 [![Alpic](https://img.shields.io/badge/Deployed_on-Alpic.ai-6366f1?style=flat-square)](https://alpic.ai)
 
-Personal portfolio for **Selvin PaulRaj K** — AI Engineer at Zinnov (Draup), specialising in AI Agents, MCP servers, RAG pipelines, LangGraph multi-agent systems, and full-stack Next.js/Python applications.
+Personal portfolio for **Selvin PaulRaj K** — AI Engineer at PlantNxt Technologies, specialising in AI Agents, MCP servers, RAG pipelines, LangGraph multi-agent systems, and full-stack Next.js/Python applications.
 
 **Live:** [selvinpaulraj.vercel.app](https://selvinpaulraj.vercel.app)  
 **MCP endpoint:** [selvinpaulraj.vercel.app/api/mcp](https://selvinpaulraj.vercel.app/api/mcp)
