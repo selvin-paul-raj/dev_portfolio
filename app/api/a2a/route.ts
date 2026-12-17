@@ -108,7 +108,7 @@ async function partsFor(text: string, explicit: SkillId | undefined, ip: string)
     parts: [
       {
         kind: "text",
-        text: `${PROFILE.name}: ${PROFILE.summary} ${PROFILE.roleNote} Open to: ${PROFILE.openTo.join(", ")}. Send a job description for an evidence-cited fit report, or ask a question about his work.`,
+        text: `${PROFILE.name}: ${PROFILE.summary} ${PROFILE.roleNote} ${PROFILE.status}. Send a job description for an evidence-cited fit report, or ask a question about his work.`,
       },
       { kind: "data", data: getProfileSummary(portfolioData) },
     ],
