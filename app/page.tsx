@@ -27,7 +27,7 @@ const PROFILE_PAGE = {
   name: "Selvin PaulRaj K — AI Engineer Portfolio",
   url: SITE_URL,
   description:
-    "Portfolio of Selvin PaulRaj K, AI Engineer and Associate Data Analyst at Zinnov/Draup. Specializes in agentic AI, MCP servers, LangGraph pipelines, hybrid retrieval, and enterprise AI automation. SPOT Recognition awardee.",
+          "Portfolio of Selvin PaulRaj K, AI Engineer at PlantNxt Technologies. Specializes in agentic AI, MCP servers, LangGraph pipelines, hybrid retrieval, and enterprise AI automation. SPOT Recognition awardee.",
   dateCreated: "2024",
   dateModified: DATA_UPDATED,
   isPartOf: { "@id": WEBSITE_ID },
