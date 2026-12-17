@@ -70,8 +70,8 @@ export default function About() {
           </div>
 
           <p className="mt-8 text-sm text-fg-2">
-            <span className="font-medium text-ok">Open to AI Engineer roles.</span>{" "}
-            Chennai, India (GMT+5:30).
+                        <span className="font-medium text-ok">AI Engineer at PlantNxt Technologies,</span>{" "}
+          Chennai, India (GMT+5:30).
           </p>
 
           <div className="mt-8 flex flex-col gap-5">
