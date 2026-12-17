@@ -58,13 +58,13 @@ const PERSON = {
     "https://linkedin.com/in/selvinpaulraj",
     "https://www.hackerrank.com/profile/selvinpaulraj",
     "https://leetcode.com/u/selvinpaulraj/",
-  ],
-  jobTitle: "Associate Data Analyst, AI Automation",
-  hasOccupation: {
+      jobTitle: "AI Engineer",
+    hasOccupation: {
     "@type": "Occupation",
     name: "AI Engineer",
     description:
       "Builds LangGraph multi-agent systems, hybrid retrieval (FAISS + BM25), MCP servers, and LLM evaluation pipelines. Open to AI Engineer roles.",
+    "Builds LangGraph multi-agent systems, hybrid retrieval (FAISS + BM25), MCP servers, and LLM evaluation pipelines. AI Engineer at PlantNxt Technologies, Chennai.",
   },
   description:
     "AI engineer specializing in agentic AI systems, MCP servers, LangGraph multi-agent pipelines, RAG systems, and enterprise AI automation. SPOT Recognition awardee at Zinnov (Draup). Claude Certified Architect – Foundations.",
@@ -119,8 +119,7 @@ const PERSON = {
   },
   worksFor: {
     "@type": "Organization",
-    name: "Zinnov (Draup)",
-    url: "https://draup.com",
+            name: "PlantNxt Technologies",
   },
   alumniOf: [
     {
