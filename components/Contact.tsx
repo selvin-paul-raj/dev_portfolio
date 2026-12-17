@@ -55,7 +55,7 @@ function DirectLinks() {
           Agents, MCP servers, RAG pipelines, or an AI engineering opening. I reply within 24 hours.
         </p>
         <p className="mt-3 text-sm font-medium text-ok">
-          Open to AI Engineer roles, based in Chennai, India.
+                  AI Engineer at PlantNxt Technologies, based in Chennai, India.
         </p>
       </div>
 
