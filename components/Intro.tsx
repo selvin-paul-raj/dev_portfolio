@@ -138,8 +138,8 @@ export default function Intro() {
 
           {/* Secondary bio — hidden on mobile so the CTAs land above the fold */}
           <p className="anim-fade-up anim-d4 hidden sm:block text-sm text-muted leading-relaxed max-w-xl mb-7">
-            At{" "}
-            <span className="text-fg-2 font-medium">Zinnov (Draup)</span>{" "}
+            Now an AI Engineer at{" "}
+            <span className="text-fg-2 font-medium">PlantNxt Technologies</span>. Before that, at Zinnov (Draup),{" "}
             I built DRI-MAS (Data Request Intelligence Multi-Agent System), a LangGraph multi-agent system that turns plain-English
             requests into validated SQL reports. Analyst turnaround went from hours to under a
             minute. Outside work I publish MCP servers and CLI agents.
@@ -192,7 +192,7 @@ export default function Intro() {
             aria-label="For recruiters"
             className="anim-fade-up anim-d5 -mt-2 mb-7 flex flex-col items-center lg:items-start gap-3"
           >
-            <span className="lg:hidden text-sm text-ok font-medium">Open to AI Engineer roles</span>
+            <span className="lg:hidden text-sm text-ok font-medium">AI Engineer @ PlantNxt Technologies</span>
             <ul className="flex flex-wrap justify-center lg:justify-start gap-2">
               {RECRUITER_LINKS.map(({ href, label, title, Icon }) => (
                 <li key={href}>
