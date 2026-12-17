@@ -17,7 +17,7 @@ export interface AskData {
   };
   skills: { skills: Record<string, string[]> };
   caseStudies?: Array<{ slug: string; title: string; problem: string; steps: Array<{ title: string; body: string }>; deepDive?: Array<{ heading: string; body: string }>; results: Array<{ value: string; label: string }> }>;
-  profile: { name: string; summary: string; roleNote: string; location: string; email: string; openTo: readonly string[]; currentCompany: string; currentRole: string; education: string };
+    profile: { name: string; summary: string; roleNote: string; location: string; email: string; status: string; currentCompany: string; currentRole: string; education: string };
 }
 
 export interface Doc {
@@ -49,7 +49,7 @@ export function buildDocs(data: AskData): Doc[] {
     id: "profile",
     kind: "profile",
     title: `${p.name} — profile`,
-    text: `${p.summary} ${p.roleNote} Current role: ${p.currentRole} at ${p.currentCompany}. Based in ${p.location}. Open to ${p.openTo.join(", ")} roles. Email ${p.email}. Education: ${p.education}.`,
+        text: `${p.summary} ${p.roleNote} Current role: ${p.currentRole} at ${p.currentCompany}. Based in ${p.location}. ${p.status}. Email ${p.email}. Education: ${p.education}.`,
     url: "/#about",
   });
 
