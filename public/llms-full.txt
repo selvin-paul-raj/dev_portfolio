@@ -5,21 +5,24 @@
 ### Personal Information
 - **Full Name:** Selvin PaulRaj K
 - **Professional Focus:** AI engineering — agentic systems, MCP servers, RAG
-- **Current Title:** Associate Data Analyst, AI Automation, Zinnov (Draup)
+- **Current Title:** AI Engineer, PlantNxt Technologies
 - **Location:** Chennai, Tamil Nadu, India
 - **Work Preference:** On-site / Hybrid / Remote
 - **Languages:** English, Tamil
 - **Primary Website:** https://selvinpaulraj.vercel.app
 
-### Professional Summary
-Selvin PaulRaj K builds agentic AI systems, MCP (Model Context Protocol) servers, RAG pipelines, and LangGraph multi-agent workflows. At Zinnov (Draup) he works as an Associate Data Analyst on the AI automation team, where he architected DRI-MAS — a LangGraph multi-agent system that turns natural-language business requests into validated SQL reports, cutting analyst turnaround from hours to minutes. He is pursuing an M.E. in Computer Science (AI specialization) at Kings Engineering College.
+Selvin PaulRaj K builds agentic AI systems, MCP (Model Context Protocol) servers, RAG pipelines, and LangGraph multi-agent workflows. He is an AI Engineer at PlantNxt Technologies, where he builds production AI and agentic systems. Before that, at Zinnov (Draup) he worked as an Associate Data Analyst on the AI automation team, where he architected DRI-MAS — a LangGraph multi-agent system that turns natural-language business requests into validated SQL reports, cutting analyst turnaround from hours to minutes. He is pursuing an M.E. in Computer Science (AI specialization) at Kings Engineering College.
 
 ---
 
 ## DETAILED WORK EXPERIENCE
 
-### 1. Associate Data Analyst, AI Automation — Zinnov (Draup)
-**Duration:** September 2025 – Present (full-time)
+### 1. AI Engineer — PlantNxt Technologies
+**Duration:** December 2026 – Present (full-time)
+**Location:** Chennai, Tamil Nadu, India (on-site)
+- Building production AI and agentic systems.
+### 2. Associate Data Analyst, AI Automation — Zinnov (Draup)
+**Duration:** September 2025 – November 2026 (full-time)
 **Location:** Arakkonam, Tamil Nadu, India (On-site)
 - Architected DRI-MAS (Data Request Intelligence Multi-Agent System), a LangGraph multi-agent system that converts natural-language business requests into validated Trino SQL and structured Excel reports — analyst turnaround dropped from hours to minutes
 - Built its 10 core components (intent and manager agents, normalisation engine, schema router, SQL generator, memory layer, evaluation framework) behind 4 FastAPI endpoints, covered by 30 automated test suites
@@ -30,23 +33,22 @@ Selvin PaulRaj K builds agentic AI systems, MCP (Model Context Protocol) servers
 - Recognised with a SPOT award (Automation CoE, June 2026)
 - Stack: Python, LangGraph, Claude API, FastAPI, Trino, PostgreSQL, FAISS, BM25, AWS S3/Glue, Playwright, Pydantic, pytest
 
-### 2. Tech Intern — Zinnov (Draup)
+### 3. Tech Intern — Zinnov (Draup)
 **Duration:** June 2025 – September 2025
 **Location:** Arakkonam, Tamil Nadu, India (On-site)
 - Built the RMS Agent, an LLM-powered role-mapping system using Gemini and FAISS semantic search
 - Automated Existing / New / Intern role classification with parallel batch processing
 - Built scraper modules (Requests, BeautifulSoup, Playwright, GNews API) with deduplication
 - Designed the architecture for a 6-stage business-signal intelligence pipeline
-
-### 3. Python Development Intern — Octanet Services Pvt Ltd
+### 4. Python Development Intern — Octanet Services Pvt Ltd
 **Duration:** May 2024 – July 2024 (Remote)
 - Built FutureFunds, a Flask web app that projects investment outcomes, with a NumPy / pandas / TensorFlow forecasting engine
 
-### 4. Web Development Intern — Veritech Software IT Services
+### 5. Web Development Intern — Veritech Software IT Services
 **Duration:** March 2024 – May 2024 (Remote)
 - Built a React portfolio with a generative-AI chatbot, a Next.js + React-Spline 3D landing page, and a MERN expense tracker
 
-### 5. Full Stack Intern — Servimos Technologies Pvt Ltd
+### 6. Full Stack Intern — Servinos Technologies Pvt Ltd
 **Duration:** July 2023 – August 2023 (On-site, Chennai)
 - Built a MERN-stack Library Management System
 
@@ -146,7 +148,7 @@ A model guards a password across five levels. Each level stacks one more defense
 
 ### DRI-MAS (Data Request Intelligence Multi-Agent System)
 
-https://selvinpaulraj.vercel.app/work/dri-mas · Designed and built · Zinnov (Draup) · Sep 2025 to present · Work · private repo
+https://selvinpaulraj.vercel.app/work/dri-mas · Designed and built · Zinnov (Draup) · Sep 2025 to Nov 2026 · Work · private repo
 
 A LangGraph multi-agent system that turns plain-English data requests into validated Trino SQL, with four human-in-the-loop interrupts and resumable state.
 
