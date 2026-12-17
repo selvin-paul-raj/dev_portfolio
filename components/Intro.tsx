@@ -100,7 +100,7 @@ export default function Intro() {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500" />
             </span>
             Chennai, India &nbsp;·&nbsp; <LocalTime /> &nbsp;·&nbsp;
-            <span className="text-ok">Open to AI Engineer roles</span>
+        <span className="text-ok">AI Engineer at PlantNxt Technologies, Chennai</span>
           </div>
 
           {/* Name */}
