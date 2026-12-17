@@ -1,7 +1,7 @@
 {
   "protocolVersion": "0.3.0",
   "name": "Selvin PaulRaj K — Portfolio Agent",
-  "description": "Agent for AI Engineer Selvin PaulRaj K (Chennai, India; open to AI Engineer roles). Send a job description for an evidence-cited fit report (deterministic, no LLM), ask a question for a grounded answer that cites portfolio sources, or send an empty message for his profile.",
+      "description": "Agent for AI Engineer Selvin PaulRaj K (Chennai, India; AI Engineer at PlantNxt Technologies). Send a job description for an evidence-cited fit report (deterministic, no LLM), ask a question for a grounded answer that cites portfolio sources, or send an empty message for his profile.",
   "url": "https://selvinpaulraj.vercel.app/api/a2a",
   "preferredTransport": "JSONRPC",
   "version": "1.1.0",
@@ -48,7 +48,7 @@
     {
       "id": "profile",
       "name": "Profile summary",
-      "description": "Selvin's role, experience totals, featured projects, certifications, contact links, and the roles he is open to. Set message.metadata.skillId to 'profile' (an empty message also gets it).",
+              "description": "Selvin's role, experience totals, featured projects, certifications, contact links, and where he works now. Set message.metadata.skillId to 'profile' (an empty message also gets it).",
       "tags": [
         "profile",
         "resume",
