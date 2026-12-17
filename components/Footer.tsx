@@ -95,8 +95,8 @@ const Footer = () => {
               <p className="mt-3 max-w-[42ch] text-base leading-relaxed text-fg-2">
                 AI engineer in Chennai, building agents, MCP servers and RAG pipelines that run in production.
               </p>
-              <p className="mt-2 text-sm font-medium text-ok">Open to AI Engineer roles.</p>
-              <div className="mt-6 flex flex-wrap gap-3">
+              <p className="mt-2 text-sm font-medium text-ok">AI Engineer at PlantNxt Technologies, Chennai.</p>
+            <div className="mt-6 flex flex-wrap gap-3">
                 <a
                   href={`mailto:${EMAIL}`}
                   className="inline-flex h-11 items-center rounded-full bg-primary px-5 text-sm font-semibold text-on-primary
