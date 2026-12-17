@@ -72,12 +72,12 @@ export const PROFILE = {
   },
   summary:
     "AI Engineer specializing in intelligent AI Agents, MCP servers, RAG systems, LangGraph multi-agent pipelines, and agentic workflows. Full-stack MERN/Next.js expertise.",
-  currentCompany: "Zinnov / Draup",
-  currentRole: "Associate Data Analyst, AI Automation",
-  roleNote:
-    "Official title is Associate Data Analyst; the day-to-day work is AI engineering — LangGraph multi-agent systems, hybrid retrieval over 2.6M records, MCP integrations, and LLM evaluation (see the Zinnov/Draup experience entries).",
-  openTo: ["AI Engineer", "GenAI / LLM Engineer", "Agentic AI Engineer", "Applied AI Engineer"],
-  fitCheckUrl: `${SITE_URL}/fit`,
+      currentCompany: "PlantNxt Technologies",
+      currentRole: "AI Engineer",
+      roleNote:
+          "AI Engineer at PlantNxt Technologies, Chennai, since Dec 2026, building production AI and agentic systems. Previously Associate Data Analyst (AI Automation) at Zinnov (Draup), Sep 2025 - Nov 2026, where the day-to-day work was AI engineering - LangGraph multi-agent systems, hybrid retrieval over 2.6M records, MCP integrations, and LLM evaluation (see the PlantNxt and Zinnov case studies).",
+      status: "AI Engineer at PlantNxt Technologies, Chennai",
+          fitCheckUrl: `${SITE_URL}/fit`,
   a2aAgentCard: `${SITE_URL}/.well-known/agent-card.json`,
   education: "M.E Computer Science with AI, Kings Engineering College",
   expertise: [
